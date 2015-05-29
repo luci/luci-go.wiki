@@ -6,8 +6,8 @@ This repo contains all of the LUCI services and libraries written in [go][1].
   * Install [maruel's pre-commit-go hooks][2].
 
 ## Tips and Tricks for writing go code
-  * [StupidGoTricks]
-  * [TestableServices]
+  * [[Stupid Go Tricks|StupidGoTricks]].
+  * [[Writing Testable Services|TestableServices]].
 
 [1]: https://golang.org
 [2]: https://github.com/maruel/pre-commit-go
