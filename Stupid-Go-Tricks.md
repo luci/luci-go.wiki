@@ -1,6 +1,8 @@
-# Style Stuff
+We use some silly tricks in go to help with readability and safety. As much as possible they're listed here to hopefully allow you to avoid nitpicking during reviews.
 
-## Use 1 line instead of 2
+## Style Stuff
+
+### Use 1 line instead of 2
 
 ```go
 // Instead of
@@ -15,9 +17,9 @@ if err := SomeFunction(); err != nil {
 }
 ```
 
-# Type Stuff
+## Type Stuff
 
-## Asserting interface implementations
+### Asserting interface implementations
 
 ```go
 // go doesn't have an explicit `implements` keyword, so instead do
