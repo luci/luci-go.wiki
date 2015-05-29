@@ -34,5 +34,6 @@ var _ = interface {
   json.Unmarshaler
 }((*MyCoolType)(nil))
 
-// This will cause the compiler to check that *MyCoolType implements all the listed interfaces.
+// This will cause the compiler to check that *MyCoolType implements
+// all of the listed interfaces.
 ```
