@@ -28,11 +28,11 @@ type MyCoolType struct {
   // some fields
 }
 
-var _ = interface {
+var _ interface {
   fmt.Stringer
   json.Marshaler
   json.Unmarshaler
-}((*MyCoolType)(nil))
+} = (*MyCoolType)(nil)
 
 // This will cause the compiler to check that *MyCoolType implements
 // all of the listed interfaces.
